@@ -25,3 +25,4 @@
 | --- | --- |
 | [catppuccin.kugutsu](https://github.com/myuron/catppuccin.kugutsu) | theme for Kugutsu, based on the Catppuccin palette |
 | [kanagawa.kugutsu](https://github.com/myuron/kanagawa.kugutsu) | theme for Kugutsu, based on the Kanagawa palette |
+| [ccusage.kugutsu](https://github.com/myuron/ccusage.kugutsu) | display the results of running ccusage in the sidebar |
